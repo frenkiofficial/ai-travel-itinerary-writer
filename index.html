@@ -1,0 +1,33 @@
+<!-- Built by @frenkiofficial — https://github.com/frenkiofficial -->
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Travel Itinerary Writer</title><link rel="stylesheet" href="styles.css"></head><body>
+<header><div><p class="eyebrow">Trip plans that fit the traveller</p><h1>AI Travel Itinerary Writer</h1>
+<p>Turn a destination, pace, and daily budget into a day-by-day itinerary with a realistic cost estimate — ready to send to a client or travel buddy.</p></div>
+<div class="actions"><button class="primary" id="copyBtn">Copy selected itinerary</button><button id="resetBtn">Reset demo</button></div></header>
+<section class="stats">
+<div class="card"><span>Plan readiness</span><strong id="statScore">–</strong></div>
+<div class="card"><span>Estimated total</span><strong id="statPrice">–</strong></div>
+<div class="card"><span>Planned activities</span><strong id="statActs">–</strong></div>
+<div class="card"><span>Copies made</span><strong id="statCopies">0</strong></div></section>
+<section class="toolbar"><div id="presets"></div></section>
+<main>
+<section class="panel"><h2>Trip details</h2>
+<div class="grid2"><label>Destination<input id="destination" type="text"></label>
+<label>Traveller first name<input id="traveler" type="text"></label></div>
+<div class="grid2"><label>Start date<input id="startDate" type="text"></label>
+<label>Staying in (area)<input id="base" type="text"></label></div>
+<div class="grid2"><label>Days<input id="days" type="number" min="1" max="14" step="1"></label>
+<label>Travellers<input id="travelers" type="number" min="1" step="1"></label></div>
+<div class="grid2"><label>Daily budget per person ($)<input id="dailyBudget" type="number" min="0" step="1"></label>
+<label>Pace<select id="pace"><option>Relaxed</option><option>Balanced</option><option>Packed</option></select></label></div>
+<label>Travel style<select id="style"><option>Culture &amp; food</option><option>Views &amp; wandering</option><option>Adventure</option></select></label>
+<label>Must-see moment<input id="mustSee" type="text"></label>
+<label>Good-to-know note<input id="note" type="text"></label>
+<h3>Plan checklist</h3><ul id="checklist"></ul></section>
+<section><aside class="panel preview"><h2 id="previewTitle">Preview</h2><p id="previewText" class="bubble"></p>
+<p class="meta" id="previewMeta"></p><p id="copyNote" class="note"></p></aside>
+<div id="variants"></div></section>
+</main>
+<footer>Built by <a href="https://github.com/frenkiofficial">@frenkiofficial</a></footer>
+<script src="data.js"></script><script src="app.js"></script></body></html>
